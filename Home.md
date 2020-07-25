@@ -19,7 +19,7 @@ When an issue is created, it’s status is TODO and it’s creation time is set 
 When a user is assigned to an issue, the status of the issue is updated to INPROGRESS as well as an entry is made into the issue’s change history.
 When the issue is moved to DONE status, we record the end time of the issue.
 
-2 A brief description of what sort of testing has been performed. 
+A brief description of what sort of testing has been performed. 
 
 I tested the code using some pre-created scenarios that can be triggered by an interactive command line interface. 
 
